@@ -568,8 +568,8 @@ if __name__ == "__main__":
             n_samples=10000,
             n_burn=1000,
             step_size=1.5,  # Adjust for good acceptance rate (~50%)
-            h=1e-5,
-            order=4  # Use 4th order for better accuracy
+            h=4e-5,
+            order=2  # Use 4th order for better accuracy
         )
         
         # Plot sampling results

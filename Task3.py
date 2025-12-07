@@ -515,7 +515,7 @@ def gradient_descent_with_decay(hydrogen, theta_init=1.0, eta_0=0.002,
         
         # 10. 检查收敛
         if abs(gradient) < 1e-9:
-            print(f"\n收敛: 梯度 < 1e-7")
+            print(f"\n收敛: 梯度 < 1e-9")
             break
         
         # 更新参数
@@ -699,11 +699,11 @@ if __name__ == "__main__":
     results = gradient_descent_with_decay(
         hydrogen,
         theta_init=0.3,      # 初始参数（远离最优值以测试收敛）
-        eta_0=0.03,         # 初始学习率
+        eta_0=0.07,         # 初始学习率
         n_iterations=200,    # 最大迭代次数
-        n_samples=10000,     # 每次迭代的样本数
-        decay_rate=1,     # 学习率衰减率
-        patience=30,         # 早停耐心值
+        n_samples=14000,     # 每次迭代的样本数
+        decay_rate=0.999,     # 学习率衰减率
+        patience=70,         # 早停耐心值
         verbose=True         # 打印详细信息
     )
     
